@@ -1,5 +1,5 @@
 # Retail Vision-AI Powered Analytics Platform
-Customer Lifetime Value Prediction
-Customer Data Analysis
-Machine Learning Models
-Python-based Analytics
+1.Customer Lifetime Value Prediction
+2.Customer Data Analysis
+3.Machine Learning Models
+4.Python-based Analytics
